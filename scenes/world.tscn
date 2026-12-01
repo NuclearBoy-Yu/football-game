@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://bxeaxucx7lwjp" path="res://assets/art/backgrounds/pitch-background.png" id="1_nnsk1"]
 [ext_resource type="Texture2D" uid="uid://dm0naq01yh8ui" path="res://assets/art/backgrounds/pitch-pattern.png" id="2_rwgxs"]
 [ext_resource type="Texture2D" uid="uid://b6sm8l3qqijt5" path="res://assets/art/backgrounds/pitch-lines.png" id="3_4wyf3"]
+[ext_resource type="PackedScene" uid="uid://ke11eegtb6yl" path="res://scenes/characters/player.tscn" id="4_k0juu"]
 
 [node name="World" type="Node2D" unique_id=1894799441]
 
@@ -21,3 +22,6 @@ centered = false
 [node name="Lines" type="Sprite2D" parent="Backgrounds" unique_id=1321330655]
 texture = ExtResource("3_4wyf3")
 centered = false
+
+[node name="Player" parent="Backgrounds/Lines" unique_id=1072599414 instance=ExtResource("4_k0juu")]
+position = Vector2(104, 92)
