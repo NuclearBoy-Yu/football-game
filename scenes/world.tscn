@@ -23,5 +23,10 @@ centered = false
 texture = ExtResource("3_4wyf3")
 centered = false
 
-[node name="Player" parent="Backgrounds/Lines" unique_id=1072599414 instance=ExtResource("4_k0juu")]
+[node name="Player" parent="." unique_id=1072599414 instance=ExtResource("4_k0juu")]
 position = Vector2(104, 92)
+control_scheme = 1
+
+[node name="Player2" parent="." unique_id=115203118 instance=ExtResource("4_k0juu")]
+position = Vector2(180, 109)
+control_scheme = 2
