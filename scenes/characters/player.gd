@@ -5,7 +5,7 @@ class_name Player
 @onready var player_sprite: Sprite2D = $PlayerSprite
 
 enum ControlScheme{CPU,P1,P2}
-enum State{MOVING,TACKLING}
+enum State{MOVING,TACKLING,RECOVERING}
 
 @export var control_scheme : ControlScheme
 @export var speed : float = 80
