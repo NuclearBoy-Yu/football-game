@@ -7,7 +7,6 @@ var time_start_tackle:= Time.get_ticks_msec()
 var tackle_finish = false
 func _enter_tree() -> void:
 	animation_player.play("tackle")
-	print(player.velocity)
 func _process(delta: float) -> void:
 	if tackle_finish:
 		if Time.get_ticks_msec() - time_start_tackle > DURATION_TACKLE:

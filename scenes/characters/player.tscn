@@ -36,6 +36,40 @@ tracks/0/keys = {
 "values": [0, 1, 2, 3]
 }
 
+[sub_resource type="Animation" id="Animation_6eyoc"]
+resource_name = "kick"
+length = 0.15
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("PlayerSprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [49, 50, 51]
+}
+
+[sub_resource type="Animation" id="Animation_kqtwu"]
+resource_name = "prep_kick"
+length = 0.1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("PlayerSprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [48]
+}
+
 [sub_resource type="Animation" id="Animation_atpat"]
 resource_name = "recover"
 length = 0.1
@@ -94,6 +128,8 @@ tracks/0/keys = {
 _data = {
 &"RESET": SubResource("Animation_yewv4"),
 &"idle": SubResource("Animation_rp718"),
+&"kick": SubResource("Animation_6eyoc"),
+&"prep_kick": SubResource("Animation_kqtwu"),
 &"recover": SubResource("Animation_atpat"),
 &"run": SubResource("Animation_76oj4"),
 &"tackle": SubResource("Animation_dyp2m")
@@ -104,6 +140,7 @@ radius = 4.0
 height = 18.0
 
 [node name="Player" type="CharacterBody2D" unique_id=1072599414]
+collision_layer = 2
 script = ExtResource("1_yewv4")
 
 [node name="PlayerSprite" type="Sprite2D" parent="." unique_id=1095198792]

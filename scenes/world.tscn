@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://dm0naq01yh8ui" path="res://assets/art/backgrounds/pitch-pattern.png" id="2_rwgxs"]
 [ext_resource type="Texture2D" uid="uid://b6sm8l3qqijt5" path="res://assets/art/backgrounds/pitch-lines.png" id="3_4wyf3"]
 [ext_resource type="PackedScene" uid="uid://ke11eegtb6yl" path="res://scenes/characters/player.tscn" id="4_k0juu"]
+[ext_resource type="PackedScene" uid="uid://dwdgwkxaapybt" path="res://ball/ball.tscn" id="5_71j4m"]
 
 [node name="World" type="Node2D" unique_id=1894799441]
 
@@ -23,10 +24,21 @@ centered = false
 texture = ExtResource("3_4wyf3")
 centered = false
 
-[node name="Player" parent="." unique_id=1072599414 instance=ExtResource("4_k0juu")]
-position = Vector2(104, 92)
+[node name="ActorContainer" type="Node2D" parent="." unique_id=1577427486]
+y_sort_enabled = true
+
+[node name="Player" parent="ActorContainer" unique_id=1072599414 instance=ExtResource("4_k0juu")]
+y_sort_enabled = true
+position = Vector2(107, 96)
 control_scheme = 1
 
-[node name="Player2" parent="." unique_id=115203118 instance=ExtResource("4_k0juu")]
+[node name="Player2" parent="ActorContainer" unique_id=115203118 instance=ExtResource("4_k0juu")]
+y_sort_enabled = true
 position = Vector2(180, 109)
 control_scheme = 2
+
+[node name="Player3" parent="ActorContainer" unique_id=1415739465 instance=ExtResource("4_k0juu")]
+position = Vector2(107, 96)
+
+[node name="Ball" parent="ActorContainer" unique_id=418589381 instance=ExtResource("5_71j4m")]
+position = Vector2(144, 98)
