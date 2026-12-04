@@ -1,7 +1,7 @@
 extends PlayerState
 class_name PlayerStateRecovering
 
-const DURATION_RECOVERING:=500
+const DURATION_RECOVERING:=300
 
 var time_start_recovering = Time.get_ticks_msec()
 
